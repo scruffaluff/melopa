@@ -1,6 +1,6 @@
 """Plotting routines with Bokeh."""
 
-# ruff: file-ignore[too-many-arguments]
+# ruff: file-ignore[too-many-parameters]
 
 from pathlib import Path
 from typing import Any, cast

@@ -6,7 +6,7 @@ set script-interpreter := ["nu"]
 set shell := ["nu", "--commands"]
 
 export DENO_INSTALL_ROOT := justfile_directory() / ".vendor/lib/deno"
-export MARIMO_SKIP_UPDATE_CHECK := "1"
+export MARIMO_SERVER_SKIP_UPDATE_CHECK := "1"
 export PATH := if os() == "windows" {
   justfile_directory() / ".vendor/bin;" + justfile_directory() /
   ".vendor/lib/deno/bin;" + env("PATH")

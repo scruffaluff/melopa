@@ -15,7 +15,7 @@ header: |-
   # melopa = { editable = true, path = "src/melopa" }
   # ///
 title: Scratchpad
-marimo-version: 0.25.2
+marimo-version: 0.26.1
 width: medium
 ---
 

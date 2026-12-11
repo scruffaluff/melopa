@@ -1,6 +1,6 @@
 """Plotting routines with Matplotlib."""
 
-# ruff: file-ignore[too-many-arguments]
+# ruff: file-ignore[too-many-parameters]
 
 from __future__ import annotations
 

@@ -1,6 +1,6 @@
 """Source code for notebook examples."""
 
-# ruff:file-ignore[undocumented-public-function, non-lowercase-variable-in-function, too-many-arguments]
+# ruff:file-ignore[undocumented-public-function, non-lowercase-variable-in-function, too-many-parameters]
 
 import numpy
 from numpy.typing import NDArray

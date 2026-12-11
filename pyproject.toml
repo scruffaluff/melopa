@@ -5,7 +5,7 @@
 
 [build-system]
 build-backend = "uv_build"
-requires = ["uv-build~=0.12"]
+requires = ["uv-build>=0.12.0,<1.0.0"]
 
 [dependency-groups]
 dev = [
@@ -16,15 +16,15 @@ dev = [
   "pytest-mock~=3.15",
   "python-lsp-server~=1.15",
   "pyzmq~=27.2",
-  "ruff~=0.16.0",
-  "ty~=0.0",
+  "ruff~=0.17.0",
+  "ty~=1.4",
 ]
 
 [project]
 # Dependency constraints must be flexible for WASM compatibility with Micropip.
 dependencies = [
   "bokeh~=3.9",
-  "marimo~=0.25.2",
+  "marimo~=0.26.1",
   "matplotlib~=3.10",
   "numpy~=2.4",
   "polars~=1.33",
@@ -69,6 +69,8 @@ auto_instantiate = true
 auto_reload = "autorun"
 on_cell_change = "autorun"
 output_max_bytes = 1000000000
+
+[tool.marimo.server]
 skip_update_check = true
 
 [tool.pytest]
